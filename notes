@@ -1,0 +1,65 @@
+Package	Why do we need it?
+streamlit	Chatbot interface
+langchain	Connect our LLM and tools
+langgraph	Build agent workflows
+langchain-ollama	Connect Qwen3 and embedding models
+langchain-chroma	Store and retrieve document embeddings
+langchain-text-splitters	Split PDF text into chunks
+pypdf	Read PDF documents
+mysql-connector-python	Connect MySQL
+python-dotenv	Read credentials from .env
+pandas	Display employee data
+
+=====================
+
+pip install -r requirements.txt
+
+
+streamlit run app.py (not working then) python -m streamlit run app.py
+
+-----------------------------
+
+CREATE TABLE IF NOT EXISTS employees (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    name VARCHAR(100) NOT NULL,
+    email VARCHAR(100) UNIQUE NOT NULL,
+    department VARCHAR(50),
+    salary DECIMAL(10,2),
+    city VARCHAR(50),
+    joining_date DATE
+);
+
+
+
+INSERT INTO employees
+(name, email, department, salary, city, joining_date)
+VALUES
+('Arun', 'arun@gmail.com', 'IT', 55000, 'Chennai', '2024-01-15'),
+('Priya', 'priya@gmail.com', 'HR', 40000, 'Coimbatore', '2023-06-10'),
+('Karthik', 'karthik@gmail.com', 'IT', 65000, 'Bangalore', '2022-03-20'),
+('Divya', 'divya@gmail.com', 'Finance', 45000, 'Chennai', '2023-08-12'),
+('Rahul', 'rahul@gmail.com', 'Sales', 35000, 'Hyderabad', '2024-02-01'),
+('Meena', 'meena@gmail.com', 'IT', 60000, 'Chennai', '2021-11-25'),
+('Suresh', 'suresh@gmail.com', 'HR', 38000, 'Madurai', '2022-09-05'),
+('Anitha', 'anitha@gmail.com', 'Finance', 48000, 'Bangalore', '2023-04-18'),
+('Vijay', 'vijay@gmail.com', 'Sales', 42000, 'Chennai', '2022-12-10'),
+('Kavitha', 'kavitha@gmail.com', 'IT', 70000, 'Hyderabad', '2021-07-15'),
+('Manoj', 'manoj@gmail.com', 'Finance', 46000, 'Coimbatore', '2024-05-01'),
+('Sneha', 'sneha@gmail.com', 'HR', 41000, 'Chennai', '2023-10-20'),
+('Prakash', 'prakash@gmail.com', 'Sales', 39000, 'Madurai', '2022-05-14'),
+('Lakshmi', 'lakshmi@gmail.com', 'IT', 58000, 'Bangalore', '2024-03-11'),
+('Gokul', 'gokul@gmail.com', 'Finance', 52000, 'Chennai', '2021-08-22');
+================
+
+Day 10 class schedule – 2 hours
+Duration	Topic
+20 min	Prepare Streamlit application
+20 min	Environment variables and requirements
+25 min	Azure VM and SSH concepts
+30 min	Deployment demonstration
+15 min	Public access and security
+10 min	Final project demonstration
+
+
+
+ 
